@@ -22,3 +22,5 @@ MIT licensed, see LICENSE.
 ![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/Dicky035/makefun-kart-entry/reward.svg)
 
 Competition: https://make.fun/bounty/best-kart-racer-game-20261222-1600
+
+Entry for the [make.fun kart racer bounty](https://make.fun/bounty/best-kart-racer-game-20261222-1600).
