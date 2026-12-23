@@ -16,3 +16,9 @@ Enter/click to start, arrows/WASD to drive, SPACE nitro, P pause, R restart, M m
 with the vendored make.fun library in `vendor/makefun-game.ts`.
 
 MIT licensed, see LICENSE.
+
+![make.fun](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)
+![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/Dicky035/makefun-kart-entry/rank.svg)
+![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/Dicky035/makefun-kart-entry/reward.svg)
+
+Competition: https://make.fun/bounty/best-kart-racer-game-20261222-1600
